@@ -15,7 +15,7 @@ pipeline {
 
         stage('2. Application Build & Test') {
             steps {
-                bat 'C:\\Users\\shree\\AppData\\Local\\Programs\\Python\\Python314\\python.exe app.py'
+                bat 'C:\Program Files\Eclipse Adoptium\jdk-21.0.13.10002-hotspot\bin\java.exe app.java'
             }
         }
 
